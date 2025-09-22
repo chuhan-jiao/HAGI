@@ -2,7 +2,7 @@
 <h1> HAGI: Head-Assisted Gaze Imputation for Mobile Eye Trackers </h1>
     
 **[Chuhan Jiao][4], &nbsp; [Zhiming Hu][5], &nbsp; [Andreas Bulling][6]** <br>
-**ACM UIST 2024**, Pittsburgh, USA <br>
+**ACM UIST 2025**, Busan, Republic of Korea <br>
 **[[Project][2]]** **[[Paper][7]]** </div>
 ----------------
 
