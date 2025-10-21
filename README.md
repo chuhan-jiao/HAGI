@@ -6,7 +6,7 @@
 **[[Project][2]]** **[[Paper][7]]** </div>
 ----------------
 
-# Code and pretrained models will be released soon
+# We are working on a updated verison of HAGI, HAGI++. Code and pretrained models of BOTH HAGI++ and HAGI will be released by the end of 2025
 
 
 # Citation 
