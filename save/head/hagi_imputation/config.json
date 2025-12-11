@@ -1,0 +1,32 @@
+{
+    "train": {
+        "epochs": 500,
+        "batch_size": 256,
+        "lr": 0.001,
+        "itr_per_epoch": 100000000.0
+    },
+    "diffusion": {
+        "layers": 4,
+        "channels": 64,
+        "nheads": 8,
+        "diffusion_embedding_dim": 128,
+        "beta_start": 0.0001,
+        "beta_end": 0.5,
+        "num_steps": 50,
+        "schedule": "quad",
+        "is_linear": false,
+        "xattn": true
+    },
+    "model": {
+        "is_unconditional": false,
+        "timeemb": 128,
+        "featureemb": 16,
+        "target_strategy": "random",
+        "use_text_embedding": false,
+        "gaze_type": "pitch_yaw",
+        "head_type": "delta_T_world_CPF",
+        "loss_type": "partcial_mix",
+        "min_mask_ratio": 0.05,
+        "interpo": false
+    }
+}
