@@ -19,10 +19,7 @@
 </p>
 
 <p align="center">
-  <video width="640" controls>
-    <source src="assets/17518.mp4" type="video/mp4">
-    Your browser does not support the video tag. You can download the video <a href="assets/17518.mp4">here</a>.
-  </video>
+  <img src="assets/17518.gif" width="640" alt="Demo Preview">
 </p>
 
 ## Updates
