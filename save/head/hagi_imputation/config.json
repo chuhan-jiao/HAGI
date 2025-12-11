@@ -27,6 +27,8 @@
         "head_type": "delta_T_world_CPF",
         "loss_type": "partcial_mix",
         "min_mask_ratio": 0.05,
-        "interpo": false
+        "interpo": false,
+        "lwrist_type": null,
+        "rwrist_type": null
     }
 }

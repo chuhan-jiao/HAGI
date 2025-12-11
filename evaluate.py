@@ -89,6 +89,10 @@ for missing_ratio in tqdm([0.9, 0.5, 0.3, 0.1]):
         test_dataset = EgoExo4d_Dataset(
             type="test", missing_ratio=missing_ratio, gaze_type=config['model']["gaze_type"], head_type=config['model']['head_type'], data_path='./datasets/hot3d/gaze_head_hot3d.npy', dataset_split_path='./datasets/hot3d/hot3d_split.npy', mask_path='./datasets/hot3d/test_missing_ratio_gt_masks.npy'
         )
+    elif args.dataset == 'nymeria_wrist':
+        test_dataset = Nymeria_Dataset(
+            data_path='./datasets/nymeria_wrist/wrist_gaze_head_nymeria.npy', dataset_split_path= './datasets/nymeria_wrist/wrist_dataset_split.npy', val_mask_path = "./datasets/nymeria_wrist/val_missing_ratio_gt_masks_wrist.npy", test_mask_path='./datasets/nymeria_wrist/test_missing_ratio_gt_masks_wrist.npy', type="test", missing_ratio=missing_ratio, gaze_type=config['model']["gaze_type"], head_type=config['model']['head_type'], lwrist_type=config['model']["lwrist_type"], rwrist_type=config['model']["rwrist_type"]
+        )
     h5_length = test_dataset.__len__()
     test_loader = DataLoader(test_dataset, batch_size=512, shuffle=False)
 
