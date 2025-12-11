@@ -1,21 +1,31 @@
 <div align="center">
+
 <h1> HAGI++: Head-Assisted Gaze Imputation and Generation </h1>
     
-**[[Arxiv][8]]** </div>
-<div align="center">
+**[[Arxiv][8]]**
+
+<br>
+
 <h1> HAGI: Head-Assisted Gaze Imputation for Mobile Eye Trackers </h1>
     
 **[Chuhan Jiao][4], &nbsp; [Zhiming Hu][5], &nbsp; [Andreas Bulling][6]** <br>
 **ACM UIST 2025**, Busan, Republic of Korea <br>
-**[[Project][2]]** **[[Paper][7]]** </div>
+**[[Project][2]]** **[[Paper][7]]**
+
+</div>
+
 ----------------
 
-<img src="assets/teaser_3-1.png" width="100%" align="middle"><br><br>
+<p align="center">
+  <img src="assets/teaser_3-1.png" width="100%" alt="HAGI++ Overview Teaser">
+</p>
 
-</div>
-<video src="assets/17518.mp4" controls></video><br><br>
-
-</div>
+<p align="center">
+  <video width="640" controls>
+    <source src="assets/17518.mp4" type="video/mp4">
+    Your browser does not support the video tag. You can download the video <a href="assets/17518.mp4">here</a>.
+  </video>
+</p>
 
 ## Updates
 
@@ -38,22 +48,22 @@
 ## Training
 
 1. **HAGI Training.**
-    ```bash
+  ```bash
     python train.py --loss_type partcial_mix --fourier --xattn
-    ```
+  ```
 2. **HAGI++ Training.**
   Use head rotation and translation.
-    ```bash
+  ```bash
     python train.py --config base_hagi++.yaml --loss_type partcial_noise --fourier --dt
-    ```  
+  ```  
   Use head rotation only (still achieve competitive performance).
-    ```bash
+  ```bash
     python train.py --config base_hagi++.yaml --loss_type partcial_noise --fourier --dt
-    ```  
+  ```  
   For gaze generation (100% missing values), although previous models also works, training one without obervation masks can achieve better performance.
-    ```bash
+  ```bash
       python train.py --config base_hagi++.yaml --loss_type partcial_noise --fourier --dt --missing_ratio 1 --generation
-    ```
+  ```
   To train 3-point HAGI++,
   ```bash
     python train_wrist.py --config base_hagi++.yaml --loss_type partcial_noise --fourier --generation
