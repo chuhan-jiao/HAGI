@@ -18,6 +18,12 @@
   <img src="assets/teaser_3-1.png" width="100%" alt="HAGI++ Overview Teaser">
 </p>
 
+<p align="center">
+  <video width="640" controls>
+    <source src="assets/17518.mp4" type="video/mp4">
+    Your browser does not support the video tag. You can download the video <a href="assets/17518.mp4">here</a>.
+  </video>
+</p>
 
 ## Updates
 
