@@ -53,7 +53,7 @@
   ```  
   Use head rotation only (still achieve competitive performance).
   ```bash
-    python train.py --config base_hagi++.yaml --loss_type partcial_noise --fourier --dt
+    python train.py --config base_hagi++.yaml --loss_type partcial_noise --head_type Rotation --fourier --dt
   ```  
   For gaze generation (100% missing values), although previous models also works, training one without obervation masks can achieve better performance.
   ```bash
