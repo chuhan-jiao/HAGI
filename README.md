@@ -1,7 +1,7 @@
 <div align="center">
 
 <h1> HAGI++: Head-Assisted Gaze Imputation and Generation </h1>    
-
+**𝗜𝗘𝗘𝗘 𝗧𝗿𝗮𝗻𝘀𝗮𝗰𝘁𝗶𝗼𝗻𝘀 𝗼𝗻 𝗩𝗶𝘀𝘂𝗮𝗹𝗶𝘇𝗮𝘁𝗶𝗼𝗻 𝗮𝗻𝗱 𝗖𝗼𝗺𝗽𝘂𝘁𝗲𝗿 𝗚𝗿𝗮𝗽𝗵𝗶𝗰𝘀** <br>
 **[[Arxiv][8]]**
 
 <h1> HAGI: Head-Assisted Gaze Imputation for Mobile Eye Trackers </h1>
