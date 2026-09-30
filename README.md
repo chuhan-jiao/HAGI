@@ -91,8 +91,9 @@ If you find our code useful or use it in your own projects, please cite our pape
 @article{jiao2025hagi++,
   title={HAGI++: Head-Assisted Gaze Imputation and Generation},
   author={Jiao, Chuhan and Hu, Zhiming and Bulling, Andreas},
-  journal={arXiv preprint arXiv:2511.02468},
-  year={2025}
+  journal={IEEE Transactions on Visualization and Computer Graphics (TVCG)},
+  year={2026},
+  doi={10.1109/TVCG.2026.3738876}
 }
 ```
 ## Acknowledgements
