@@ -42,7 +42,7 @@
    conda create -f environment.yaml -n hagi
    ```
 3. **Download the preprocessed datasets.**
-  Download the preprocessed datasets from [this link](https://share.hcics.simtech.uni-stuttgart.de/s/FkdefbntHgX4Rc9) (password: `GyBQ1r7'{). After downloading, extract the folders and place them inside the [datasets](./datasets/) directory.
+  Download the preprocessed datasets from [this link](https://share.cai.simtech.uni-stuttgart.de/s/ri47xbidaFyWpRo) (password: `VMAs>\t/e7'{). After downloading, extract the folders and place them inside the [datasets](./datasets/) directory.
 
 ## Training
 
